@@ -1,0 +1,23 @@
+{
+	"FileVersion": 3,
+	"Version": 1,
+	"VersionName": "1.0",
+	"FriendlyName": "EngineWire Meshy Sample Extension",
+	"Description": "An example extension provider that generates a 3D model from text with the Meshy API, using your own MESHY_API_KEY. It joins only once listed in Project Settings > EngineWire > Trusted Extension Providers.",
+	"Category": "Editor",
+	"EnabledByDefault": true,
+	"CanContainContent": false,
+	"Modules": [
+		{
+			"Name": "EngineWireMeshy",
+			"Type": "Editor",
+			"LoadingPhase": "PreDefault"
+		}
+	],
+	"Plugins": [
+		{
+			"Name": "EngineWire",
+			"Enabled": true
+		}
+	]
+}

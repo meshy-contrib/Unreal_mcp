@@ -177,7 +177,7 @@ For each move, check engine-plugin absent, disabled and enabled, both a C++ proj
 
 ## Capabilities from another plugin
 
-A plugin that is not EngineWire can add capabilities on the same path as the built-in ones, without changing EngineWire. `samples/extension-provider/` is a working one.
+A plugin that is not EngineWire can add capabilities on the same path as the built-in ones, without changing EngineWire. `samples/extension-provider/` is a working one, and its `EngineWireMeshy/` shows a provider that calls a web service (the Meshy API) and answers from the HTTP callback.
 
 1. **Implement `IEngineWireCapabilityProvider`** (`Public/IEngineWireCapabilityProvider.h`) and register it as a modular feature under `IEngineWireCapabilityProvider::FeatureName()` when your module starts, before the editor finishes starting: providers are read once, when EngineWire builds its catalog.
 2. **Hand over your records.** `RecordsJson()` returns a JSON array of records in the generated shard shape (`{"record": {...}}`, as `Private/MCP/Generated/` carries them); [`extension-records.schema.generated.json`](extension-records.schema.generated.json) is that shape as a JSON Schema.

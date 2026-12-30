@@ -12,6 +12,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 <details>
 <summary><b>✨ Added</b></summary>
 
+- **Sample extension for Meshy**: `samples/extension-provider/EngineWireMeshy` generates a model from text with your own `MESHY_API_KEY` (`ext_enginewiremeshy.start_model`, `fetch_model`) and saves the GLB under `Saved/Imports/Meshy` for `asset.import`. It is off until you copy it in and trust it.
 - **Saved levels**: `control_actor` `list` takes `levelPath` and reads a level that is not open from its file, with every filter and `propertyNames`.
 - **Imports**: `materialPrefix` puts the project's own materials on a model in place of the file's (a slot somebody gave another one keeps it over a new version), `collisionType` sets its collision (`none` for scenery), `compressionSettings` says what a picture is for (`Masks`), `preserveArea` keeps leaves and grass from thinning out under Nanite without a second build, and the answer says what mesh it is now, a skeletal one too (triangles, size, Nanite, collision, each slot's material).
 - **Movements out of a GLB**: `import` with `skeletonPath` brings the animation takes of a glTF or GLB onto a skeleton that is there, all of them at once and each under its own name (`takes` counts them; UE 5.7 on). Only an FBX could, one name for the first of its takes.
